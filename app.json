@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Savings Fintech POC",
+    "slug": "expo-fintech-kyc-savings",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "savingsfintech",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.phungnlg.savingsfintech",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used for KYC liveness and ID document verification.",
+        "NSFaceIDUsageDescription": "Used to secure your wallet with biometrics."
+      }
+    },
+    "android": {
+      "package": "com.phungnlg.savingsfintech",
+      "adaptiveIcon": {
+        "backgroundColor": "#0E1116"
+      },
+      "permissions": ["CAMERA", "USE_BIOMETRIC", "USE_FINGERPRINT"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      "expo-local-authentication",
+      "expo-secure-store"
+    ]
+  }
+}
